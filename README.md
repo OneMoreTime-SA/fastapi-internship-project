@@ -2,7 +2,7 @@
 
 A hands-on onboarding project. You'll build a small **FastAPI** web service with a simple user + login system, backed by a **MySQL** database running on your own machine — and you'll do it using the same workflow a real software team uses: clone, work on a branch, and open a pull request for review.
 
-> 📄 **Follow the onboarding guide.** Your mentor has shared a step-by-step guide (`FastAPI_Intern_Onboarding_Guide.pdf`) that walks through every step in detail. This README is the quick reference; the guide is the full walkthrough. When in doubt, follow the guide.
+> 📄 **Follow the onboarding guide.** Attached is a step-by-step guide (`FastAPI_Intern_Onboarding_Guide.pdf`) that walks through every step in detail. This README is the quick reference; the guide is the full walkthrough. When in doubt, follow the guide.
 
 ---
 
@@ -51,7 +51,7 @@ You'll create these files as you work through the guide:
 ## Prerequisites
 
 - Python 3.12+
-- A GitHub account (your mentor will add you to this repo)
+- A GitHub account (you will be added to this repo)
 - GitHub Desktop — https://desktop.github.com
 - VS Code — https://code.visualstudio.com
 - MySQL (installed locally) — see the onboarding guide, Part 6
@@ -60,7 +60,7 @@ You'll create these files as you work through the guide:
 ## Quick start
 
 ```bash
-# 1. Clone (your mentor will give you the URL)
+# 1. Clone (you will be given the URL)
 git clone <REPO_URL>
 cd <repo-folder>
 
@@ -103,7 +103,7 @@ When everything runs and all four endpoints work:
 2. Double-check that **`.env` is NOT committed** — only `.env.example` belongs in the repo.
 3. Open a pull request from your branch into `main` (see the onboarding guide, Part 8).
 4. Give it a clear title and a short description of what you built and how to run it.
-5. Your mentor will review it, may request changes, and will merge it once it's approved.
+5. Will be reviewed, may request changes, and will merge it once it's approved.
 
 If your reviewer requests changes, just make them on the **same branch** and push again — the pull request updates automatically.
 
@@ -111,6 +111,6 @@ If your reviewer requests changes, just make them on the **same branch** and pus
 
 ## Getting help
 
-- Full walkthrough: the onboarding guide your mentor shared.
+- Full walkthrough: the onboarding guide shared.
 - Stuck on an error? Check the **Troubleshooting** appendix in the guide first.
-- Still stuck? Ask your mentor — asking early is encouraged.
+- Still stuck? Ask for help! — asking early is encouraged.
