@@ -1,0 +1,12 @@
+# Web framework + server
+fastapi>=0.110
+uvicorn[standard]>=0.29
+
+# Database: ORM + MySQL driver
+sqlalchemy>=2.0
+pymysql>=1.1
+cryptography>=42.0        # required by PyMySQL for MySQL 8's default auth
+
+# Data validation + reading the .env file
+pydantic>=2.6
+pydantic-settings>=2.2
